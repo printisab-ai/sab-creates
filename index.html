@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  
+  <title>SAB Creates</title>
+</head>
+
+<body>
+  <header>
+    <img class="logo" src="./assets/sabcreates-logo.png" alt="Sab Creates logo">
+    <p>Digital products. Design tutorials.<br>Sab Creates makes creativity simple.</p>
+  </header>
+
+  <main>
+    <section class="products">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=800&q=80" alt="Digital planner preview">
+        <h3>Photostrips</h3>
+        <p>2 clean, minimal photostrips to keep your memories into frame .</p>
+        <div class="price">Php 10.00</div>
+        <button onclick="openPopup()">Message Now</button>
+      </div>
+
+      <div class="card">
+        <img class="angpaos-image" src="./assets/angpaos.png" alt="Christmas Angpaos">
+        <h3>Christmas Angpaos</h3>
+        <p>2 pc red & green minimalist design for cozy christmas card/angpao</p>
+        <div class="price">Php 10.00</div>
+        <button onclick="openPopup()">Message Now</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?auto=format&fit=crop&w=800&q=80" alt="Instagram templates preview">
+        <h3>Wall Art Prints</h3>
+        <p>Printable quotes and illustrations to brighten your space.</p>
+        <div class="price">Php 25.00</div>
+        <button onclick="openPopup()">Message Now</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img class="footer-image" src="./assets/sabcreates-footer.png" alt="Sab Creates footer banner">
+    <p>© 2025 SAB Creates · Digital products only · No physical shipping</p>
+    <button class="terms-btn" onclick="openTerms()">Terms and Conditions</button>
+  </footer>
+
+  
+  <div class="social-popup" id="popup">
+    <div class="popup-card">
+      <h3>Message SAB Creates</h3>
+      <a href="https://www.facebook.com/profile.php?id=61584265743930" target="_blank">Facebook</a>
+      <a href="https://www.instagram.com/sabcreatesdp_/" target="_blank">Instagram</a>
+      <a href="https://www.tiktok.com/@sabcreatesdp_?is_from_webapp=1&sender_device=pc" target="_blank">TikTok</a>
+      <div class="close" onclick="closePopup()">Close</div>
+    </div>
+  </div>
+
+ 
+  <div class="terms-popup" id="termsPopup">
+    <div class="terms-card">
+      <h2>Terms and Conditions</h2>
+
+      <p>By purchasing any product from SAB Creates, you agree to the following terms:</p>
+
+      <h3>Digital Products</h3>
+      <p>All products sold are digital. No physical items will be shipped or delivered.</p>
+
+      <h3>Payments</h3>
+      <ul>
+        <li>All prices are listed in Philippine Peso (PHP).</li>
+        <li><strong>GCash is the official mode of payment.</strong></li>
+        <li>Payments must be sent to the authorized GCash account provided.</li>
+        <li>We are not responsible for payments sent to incorrect accounts.</li>
+      </ul>
+
+      <h3>Access and Usage</h3>
+      <ul>
+        <li>Digital products are released after payment confirmation.</li>
+        <li>For personal use only.</li>
+        <li>No sharing, reselling, or redistribution.</li>
+      </ul>
+
+      <h3>No Refund Policy</h3>
+      <p>Due to the nature of digital products, all sales are final and non-refundable.</p>
+
+      <p style="text-align:center; font-weight:bold;">
+        Proceeding with payment means you agree to these terms.
+      </p>
+
+      <div class="close" onclick="closeTerms()">Close</div>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+
+  <script>
+    function openPopup() {
+      document.getElementById('popup').style.display = 'flex';
+    }
+
+    function closePopup() {
+      document.getElementById('popup').style.display = 'none';
+    }
+
+    function openTerms() {
+      document.getElementById('termsPopup').style.display = 'flex';
+    }
+
+    function closeTerms() {
+      document.getElementById('termsPopup').style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>

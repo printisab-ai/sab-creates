@@ -1,0 +1,219 @@
+:root {
+      --blue: #cfe9f5;
+      --pink: #f6d6e8;
+      --text: #333;
+      --accent: #7aaacb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, var(--blue), var(--pink));
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 3rem 1rem 2rem;
+      text-align: center;
+    }
+
+    .logo {
+      width: 150px;
+      max-width: 90%;
+      margin: 0 auto 1rem;
+      display: block;
+      border-radius: 50%;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      overflow: hidden;
+
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 16px;
+      padding: 1.5rem;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .price {
+      font-weight: bold;
+      margin-bottom: 1rem;
+    }
+
+    .card button {
+      background: var(--accent);
+      border: none;
+      color: white;
+      padding: 0.7rem 1rem;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .social-popup {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.4);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 10;
+    }
+
+    .popup-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 320px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+
+    .popup-card h3 {
+      margin-bottom: 1rem;
+    }
+
+    .popup-card a {
+      display: block;
+      margin: 0.6rem 0;
+      text-decoration: none;
+      background: var(--accent);
+      color: white;
+      padding: 0.6rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+
+    .close {
+      margin-top: 1rem;
+      font-size: 0.8rem;
+      opacity: 0.7;
+      cursor: pointer;
+    }
+
+    .card button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    footer {
+      text-align: center;
+      padding: 3rem 1rem;
+      font-size: 0.9rem;
+      opacity: 0.9;
+      background: rgba(255, 255, 255, 0.4);
+      margin-top: 3rem;
+    }
+
+    .footer-image {
+      width: 100%;
+      max-width: 600px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 18px;
+      margin: 0 auto 1.5rem;
+      display: block;
+    }
+
+     .terms-btn {
+      margin-top: 10px;
+      background: none;
+      border: none;
+      color: #555;
+      text-decoration: underline;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    /* TERMS POPUP */
+    .terms-popup {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.6);
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+
+    }
+
+    .terms-card {
+      padding: 25px;
+      max-width: 500px;
+      width: 90%;
+      max-height: 80vh;
+      overflow-y: auto;
+      border-radius: 10px;
+      line-height: 1.6;
+      text-align: left;
+      background: #cfe9f5;
+      
+    
+    }
+
+    .terms-card h2 {
+      margin-top: 0;
+      text-align: center;
+    }
+
+    .terms-card h3 {
+      margin-top: 20px;
+    }
+
+    .terms-card .close {
+      margin-top: 20px;
+      text-align: center;
+      cursor: pointer;
+      font-weight: bold;
+    }
